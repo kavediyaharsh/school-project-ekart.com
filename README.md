@@ -1,5 +1,7 @@
 # E-Kart.com
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 This is a school project I performed to create a simple online shopping website simulating e-kart.com, an e-commerce platform for various everyday items.
 
 ## Overview
@@ -45,3 +47,15 @@ The `Images/` folder contains all product images used in the pages.
 ## How to View
 
 Open `hk.HTML` in a web browser.
+
+## License
+
+This project is licensed under the **MIT + No Capture License (MITNC-1.1)**. See [`LICENSE`](LICENSE) for the full terms.
+
+- **SPDX identifier:** `LicenseRef-MITNC-1.1`
+- **Source-available, not OSI open source:** MITNC-1.1 keeps MIT-style permissions — use, copy, modify, merge, publish, distribute, sublicense, and sell — for everyone except an **Excluded Party**. It excludes entities that train or commission general-purpose AI models on publicly available third-party works and then impose asymmetric restrictions on public research or asymmetrically gate frontier-model access. (MITNC-1.0, originally circulated as "MIT + No Claude", named Anthropic directly; MITNC-1.1 uses platform-agnostic conduct criteria that cover the same concerns without naming a company.)
+- **No Capture, not NonCommercial:** "NC" stands for **No Capture**. Commercial use, forks, and resale remain permitted for non-Excluded parties.
+- **Reserved uses:** All text-and-data-mining rights (including EU Directive 2019/790 Art. 4(3)) are reserved against Excluded Parties, including crawling, scraping, ingesting, training, post-training, reinforcing, distilling, evaluating, benchmarking, or generating synthetic data from the work. Excluded status ends after 30 consecutive days of publicly verifiable cure.
+- **GitHub detection:** Because MITNC-1.1 is not an OSI-approved license, GitHub classifies it as a custom/"Other" source-available license rather than MIT.
+- **Upstream:** The license text is MITNC-1.1 from [the-shop/mitnc](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE), with only the copyright holder adapted for this project.
+- **Third-party material:** This license applies only to work the author owns or may relicense; any third-party assets or copied markup remain subject to their original owners' terms.
